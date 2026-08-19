@@ -1,0 +1,1 @@
+enum SubscriptionPeriod { month, year }
